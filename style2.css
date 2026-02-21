@@ -1,0 +1,122 @@
+﻿body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    background-color: #f0f2f5;
+    color: #333;
+}
+.sidebar {
+    width: 250px;
+    background: linear-gradient(180deg, #2c3e50, #34495e);
+    color: white;
+    padding: 20px;
+    height: 100vh;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.2);
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+    .sidebar h2 {
+        margin-top: 0;
+        font-size: 1.4em;
+        border-bottom: 1px solid rgba(255,255,255,0.3);
+        padding-bottom: 10px;
+    }
+    .sidebar input {
+        width: 100%;
+        padding: 8px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 4px;
+        outline: none;
+    }
+    .sidebar button {
+        width: 100%;
+        padding: 8px;
+        background: #2980b9;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+        .sidebar button:hover {
+            background: #1f6391;
+        }
+    .sidebar ul {
+        list-style: none;
+        padding: 0;
+        margin-top: 20px;
+    }
+    .sidebar li {
+        margin: 12px 0;
+    }
+    .sidebar a {
+        color: #ecf0f1;
+        text-decoration: none;
+        font-size: 1.1em;
+        transition: color 0.3s ease;
+    }
+        .sidebar a:hover {
+            color: #1abc9c;
+        }
+
+        .sidebar a[target="_blank"]::after {
+            content: " ↗";
+            font-size: 0.8em;
+        }
+.content {
+    flex: 1;
+    padding: 40px;
+    margin-left: 250px;
+    background: white;
+    min-height: 100vh;
+}
+h1, h2 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+.edit-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 16px;
+    background: #27ae60;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+    .edit-link:hover {
+        background: #1e8449;
+    }
+textarea {
+    width: 100%;
+    padding: 12px;
+    font-family: monospace;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical;
+}
+form button {
+    margin-top: 10px;
+    padding: 10px 16px;
+    background: #2980b9;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+    form button:hover {
+        background: #1f6391;
+    }
+@media (max-width: 768px) {
+    .sidebar {
+        width: 200px;
+    }
+
+    .content {
+        margin-left: 200px;
+        padding: 20px;
+    }
+}
